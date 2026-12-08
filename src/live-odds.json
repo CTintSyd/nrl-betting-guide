@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T17:45:41.219Z",
-  "quotaRemaining": 458,
+  "updated": "2026-12-08T05:51:37.599Z",
+  "quotaRemaining": 455,
   "round": 27,
   "venueOverride": {
     "venue": "Suncorp Stadium",
@@ -14,16 +14,16 @@
       "commenceTime": "2027-02-27T02:30:00Z",
       "bookmaker": "sportsbet",
       "h2h": {
-        "home": 1.6,
-        "away": 2.34
+        "home": 1.61,
+        "away": 2.32
       },
       "line": {
         "home": {
-          "odd": 1.83,
+          "odd": 1.85,
           "point": -3.5
         },
         "away": {
-          "odd": 1.98,
+          "odd": 1.96,
           "point": 3.5
         }
       },
@@ -36,14 +36,8 @@
         {
           "key": "sportsbet",
           "name": "Sportsbet",
-          "home": 1.6,
-          "away": 2.34
-        },
-        {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.65,
-          "away": 2.25
+          "home": 1.61,
+          "away": 2.32
         },
         {
           "key": "ladbrokes_au",
@@ -92,12 +86,6 @@
           "away": 3.27
         },
         {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.36,
-          "away": 3.15
-        },
-        {
           "key": "ladbrokes_au",
           "name": "Ladbrokes",
           "home": 1.36,
@@ -142,12 +130,6 @@
           "name": "Sportsbet",
           "home": 1.48,
           "away": 2.66
-        },
-        {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.47,
-          "away": 2.7
         },
         {
           "key": "ladbrokes_au",
@@ -196,12 +178,6 @@
           "away": 2.8
         },
         {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.42,
-          "away": 2.85
-        },
-        {
           "key": "ladbrokes_au",
           "name": "Ladbrokes",
           "home": 1.45,
@@ -246,12 +222,6 @@
           "name": "Sportsbet",
           "home": 1.8,
           "away": 2.05
-        },
-        {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.73,
-          "away": 2.1
         },
         {
           "key": "ladbrokes_au",
@@ -300,12 +270,6 @@
           "away": 2.53
         },
         {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.5,
-          "away": 2.6
-        },
-        {
           "key": "ladbrokes_au",
           "name": "Ladbrokes",
           "home": 1.55,
@@ -350,12 +314,6 @@
           "name": "Sportsbet",
           "home": 1.86,
           "away": 1.98
-        },
-        {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.85,
-          "away": 1.95
         },
         {
           "key": "ladbrokes_au",
@@ -448,12 +406,6 @@
           "name": "Sportsbet",
           "home": 1.92,
           "away": 1.92
-        },
-        {
-          "key": "tab",
-          "name": "TAB",
-          "home": 1.95,
-          "away": 1.85
         },
         {
           "key": "ladbrokes_au",
